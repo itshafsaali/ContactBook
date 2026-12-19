@@ -36,7 +36,7 @@ No external packages are required.
 1. Clone this repository:
 
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/itshafsaali/ContactBook.git
    ```
 
 2. Open the project directory:
